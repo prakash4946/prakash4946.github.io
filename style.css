@@ -29,24 +29,51 @@ body {
 #dhead {
     margin-top: 20px;
 }
+/* Header: photo on the left, PRAKASH.B beside it, vertically centered (karpathy.ai style) */
+#dhead .row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+}
 #dpic {
-    grid-column: span 6;
+    flex: 0 0 auto;
     text-align: right;
 }
 #ddesc {
-    padding-top: 40px;
-    padding-left: 20px;
-    grid-column: span 6;
+    flex: 0 1 auto;
+    padding-top: 0;
+    padding-left: 24px;
+    text-align: left;
 }
-@media (max-width: 991px) {
+@media (max-width: 479px) {
+    #dhead .row {
+      flex-direction: column;
+    }
     #dpic {
-      grid-column: span 12;
       text-align: center;
     }
     #ddesc {
-      grid-column: span 12;
-      padding-top: 20px;
+      padding-top: 16px;
+      padding-left: 0;
       text-align: center;
+    }
+    #ddesc h2 {
+      margin-left: auto;
+      margin-right: auto;
+    }
+}
+@media (min-width: 480px) and (max-width: 800px) {
+    #dpic img {
+        width: 180px;
+        height: 180px;
+    }
+    #ddesc {
+        padding-left: 18px;
+    }
+    #ddesc h2 {
+        max-width: 280px;
     }
 }
 h1 {
