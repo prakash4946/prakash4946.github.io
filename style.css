@@ -342,7 +342,7 @@ code {
     font-size: 14px;
     margin-top: 2px;
 }
-#dico a, #dico #iemail {
+#dico a, #dico .reveal-ico {
     display: inline-block;
     vertical-align: middle;
 }
