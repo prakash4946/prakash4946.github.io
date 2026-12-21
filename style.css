@@ -342,8 +342,16 @@ code {
     font-size: 14px;
     margin-top: 2px;
 }
-#dico a {
+#dico a, #dico #iemail {
     display: inline-block;
+    vertical-align: middle;
+}
+#demail a {
+    color: #555;
+    text-decoration: none;
+}
+#demail a:hover {
+    text-decoration: underline;
 }
 @media (min-width: 360px) and (max-width: 519px) {
     #dpic img {

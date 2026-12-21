@@ -6,7 +6,7 @@
     <title>PRAKASH.B (prakash4946)</title>
     <meta name="description" content="PRAKASH.B — AI Engineer. Agent Engineering &amp; Sandbox Optimization. LLMs, RAG, NLP, computer vision, production AI.">
     <link rel="icon" href="assets/avatar.png">
-    <link rel="stylesheet" type="text/css" href="style.css?v=5">
+    <link rel="stylesheet" type="text/css" href="style.css?v=6">
   </head>
   <body>
 
@@ -25,7 +25,9 @@
             <a href="https://dev.to/prakash4946" title="DEV.to"><img src="assets/icons/dev.svg" alt="DEV.to" class="iico" /></a>
             <a href="https://medium.com/@prakash4946" title="Medium"><img src="assets/icons/medium.svg" alt="Medium" class="iico" /></a>
             <a href="https://prakash4946.substack.com" title="Substack"><img src="assets/icons/substack.svg" alt="Substack" class="iico" /></a>
+            <img src="assets/icons/email.svg" alt="Email" class="iico" id="iemail" title="bp20192222@gmail.com" role="button" tabindex="0" style="cursor: pointer;" />
           </div>
+          <div id="demail"><a href="mailto:bp20192222@gmail.com">bp20192222@gmail.com</a></div>
         </div>
       </div>
     </div>
@@ -343,5 +345,21 @@
         <div class="foot-note">Plain HTML and CSS, hosted on GitHub Pages.</div>
       </div>
     </footer>
+    <script>
+      (function () {
+        var btn = document.getElementById('iemail');
+        var box = document.getElementById('demail');
+        var shown = false;
+        function toggle() {
+          if (shown) { window.location.href = 'mailto:bp20192222@gmail.com'; return; }
+          shown = true;
+          box.style.opacity = 1;
+        }
+        btn.addEventListener('click', toggle);
+        btn.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+        });
+      })();
+    </script>
   </body>
 </html>
